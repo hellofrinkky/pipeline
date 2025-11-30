@@ -1,0 +1,8 @@
+credentials.json
+*.csv
+*.json
+__pycache__/
+*.pyc
+.env
+.DS_Store
+postgres_data/
